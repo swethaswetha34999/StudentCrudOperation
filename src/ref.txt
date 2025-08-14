@@ -1,0 +1,6 @@
+SRegno int 
+SName varchar(50)
+SDob date
+SGender varchar(1)
+SCourse varchar(50)
+SFees int
